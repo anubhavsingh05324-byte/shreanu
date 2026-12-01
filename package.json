@@ -1,0 +1,9 @@
+{
+  "name": "shreanu-drone-show",
+  "version": "1.0.0",
+  "description": "3D Drone Light Show & Portrait Formation Website",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}
